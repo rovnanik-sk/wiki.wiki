@@ -1,0 +1,2 @@
+* Go here : [MS Graph](https://developer.microsoft.com/en-us/graph/graph-explorer)
+* To access a Sharepoint List, use GET request in this shape : _https://graph.microsoft.com/v1.0/sites/**Site ID**/lists/**List ID**/items?$expand=fields_
