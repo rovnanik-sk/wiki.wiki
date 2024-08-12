@@ -1,4 +1,4 @@
-1.
+1. 
 ![image](https://github.com/user-attachments/assets/30735cec-8e33-4afb-9240-f3e9a8dda63d)
 2. C/Windows/System32/drivers/etc/hosts -> add **194.160.186.71 rsk** to this file.
 3. VPN type must be - SSTP
