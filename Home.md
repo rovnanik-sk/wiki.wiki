@@ -3,3 +3,4 @@
 * [How to remotely connect](https://github.com/rovnanik-sk/wiki/wiki/How-to-remotely-connect.)
 * [Quasar Dialog Form](https://github.com/rovnanik-sk/wiki/wiki/Quasar-Dialog-Form)
 * [Update Sharepoint Lookup column](https://github.com/rovnanik-sk/wiki/wiki/Update-Sharepoint-List-Lookup-column)
+* [Sharepoint permissions](https://github.com/rovnanik-sk/wiki/wiki/Sharepoint-permissions)
